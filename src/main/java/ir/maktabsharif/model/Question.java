@@ -15,10 +15,13 @@ import java.awt.*;
 @NoArgsConstructor
 @AllArgsConstructor
 @ToString
-public abstract class Question extends BaseEntity {
+public class Question extends BaseEntity {
     private String text;
     private int defaultScore;
     @ManyToOne
     private Exam exam;
 
+public Question(Integer questionId){
+    super(questionId);
+}
 }
