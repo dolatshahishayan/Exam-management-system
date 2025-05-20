@@ -8,7 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-public abstract class BaseServiceImpl<T, U, V, W extends BaseEntity, R extends CrudRepository<W>> implements BaseService<T, U, V, W> {
+public abstract class BaseServiceImpl<T, U, V, W extends BaseEntity, R extends CrudRepository<W>> implements BaseService<T, U, V> {
     public final R repository;
 
     public BaseServiceImpl(R repository) {
