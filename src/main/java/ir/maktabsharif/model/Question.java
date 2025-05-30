@@ -5,8 +5,6 @@ import ir.maktabsharif.model.enums.QuestionType;
 import jakarta.persistence.*;
 import lombok.*;
 
-import java.awt.*;
-
 @Entity
 @Inheritance(strategy = InheritanceType.JOINED)
 @Getter

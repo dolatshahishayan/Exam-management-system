@@ -1,7 +1,6 @@
 package ir.maktabsharif.utility;
 
 import ir.maktabsharif.dto.*;
-import ir.maktabsharif.model.Student;
 import ir.maktabsharif.model.User;
 import ir.maktabsharif.model.enums.Role;
 
@@ -323,13 +322,13 @@ public class UserMenu {
         };
         if (role == Role.STUDENT) {
             StudentSaveDTO student = new StudentSaveDTO(firstName, lastName, username, password, role,null);
-            ApplicationContext.getStudentService().save(student);
+            ApplicationContext.getStudentService().register(student);
             System.out.println("Student registered!");
             return;
         }
         if (role == Role.TEACHER) {
             TeacherSaveDTO teacher = new TeacherSaveDTO(firstName, lastName, username, password, role,null);
-            ApplicationContext.getTeacherService().save(teacher);
+            ApplicationContext.getTeacherService().register(teacher);
             System.out.println("Teacher registered!");
         }
         mainMenu();

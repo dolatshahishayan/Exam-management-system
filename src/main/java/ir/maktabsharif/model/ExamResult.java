@@ -35,10 +35,6 @@ public class ExamResult extends BaseEntity {
         this.isFinalized = isFinalized;
     }
 
-    public void finalizeResult() {
-        this.isFinalized = true;
-    }
-
     public boolean isFinalized() {
         return isFinalized;
     }

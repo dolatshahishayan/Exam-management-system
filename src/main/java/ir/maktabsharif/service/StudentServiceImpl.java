@@ -26,7 +26,7 @@ public class StudentServiceImpl extends BaseServiceImpl<StudentSaveDTO, StudentU
     }
 
     @Override
-    public StudentFindDTO register(StudentSaveDTO studentSaveDTO) {
+    public void register(StudentSaveDTO studentSaveDTO) {
         Student student = mapSaveDTOToEntity(studentSaveDTO);
         if (userService.existsByUsername(student.getUsername())) {
             throw new UserExistsException();
@@ -34,7 +34,8 @@ public class StudentServiceImpl extends BaseServiceImpl<StudentSaveDTO, StudentU
         student.setStatus(Status.PENDING);
         boolean validate = ValidationUtil.validate(mapEntityToSaveDTO(student));
         if (validate) {
-            return save(mapEntityToSaveDTO(student));
+            save(mapEntityToSaveDTO(student));
+            return;
         }
         throw new NoStudentCreatedException();
     }

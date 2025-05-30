@@ -235,12 +235,6 @@ public class ExamServiceImpl extends BaseServiceImpl<ExamSaveDTO, ExamUpdateDTO,
     }
 
     @Override
-    public List<Question> getQuestionsByExam(Integer examId) {
-        Exam exam = mapFindDTOToEntity(findById(examId));
-        return exam.getQuestions();
-    }
-
-    @Override
     public void removeQuestionFromExam(Integer examId, Integer questionId) {
         Exam exam = mapFindDTOToEntity(findById(examId));
 

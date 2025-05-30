@@ -2,8 +2,6 @@ package ir.maktabsharif.dto;
 
 import ir.maktabsharif.model.Course;
 import ir.maktabsharif.model.Question;
-import jakarta.persistence.ManyToOne;
-import jakarta.persistence.OneToMany;
 import lombok.*;
 
 import java.time.LocalDateTime;

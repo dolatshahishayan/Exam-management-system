@@ -1,11 +1,8 @@
 package ir.maktabsharif.dto;
 
 import ir.maktabsharif.model.Exam;
-import ir.maktabsharif.model.ExamResult;
-import ir.maktabsharif.model.StudentCourseEnrollment;
 import ir.maktabsharif.model.enums.Role;
 import ir.maktabsharif.model.enums.Status;
-import jakarta.persistence.OneToMany;
 import lombok.*;
 
 import java.util.ArrayList;

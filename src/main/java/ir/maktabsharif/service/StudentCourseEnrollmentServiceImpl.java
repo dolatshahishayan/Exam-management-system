@@ -1,6 +1,5 @@
 package ir.maktabsharif.service;
 
-import ir.maktabsharif.base.service.BaseService;
 import ir.maktabsharif.base.service.BaseServiceImpl;
 import ir.maktabsharif.dto.StudentCourseEnrollmentFindDTO;
 import ir.maktabsharif.dto.StudentCourseEnrollmentSaveDTO;

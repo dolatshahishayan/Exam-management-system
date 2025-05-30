@@ -25,11 +25,6 @@ public class QuestionServiceImpl extends BaseServiceImpl<QuestionSaveDTO, Questi
     }
 
     @Override
-    public List<QuestionFindDTO> findQuestionByCourse(Course course) {
-        return repository.findByCourse(course);
-    }
-
-    @Override
     public void setDefaultScoreForQuestion(Integer examId, Integer questionId, int score) {
         Exam exam = examService.mapFindDTOToEntity(examService.findById(examId));
         Question question = new Question();

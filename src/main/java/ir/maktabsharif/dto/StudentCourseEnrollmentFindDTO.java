@@ -2,7 +2,6 @@ package ir.maktabsharif.dto;
 
 import ir.maktabsharif.model.Course;
 import ir.maktabsharif.model.Student;
-import jakarta.persistence.ManyToOne;
 import lombok.*;
 
 @Getter

@@ -4,8 +4,6 @@ import ir.maktabsharif.base.model.BaseEntity;
 import ir.maktabsharif.base.repository.CrudRepository;
 import ir.maktabsharif.exceptions.NoElementFoundException;
 
-import java.util.ArrayList;
-import java.util.List;
 import java.util.Optional;
 
 public abstract class BaseServiceImpl<T, U, V, W extends BaseEntity, R extends CrudRepository<W>> implements BaseService<T, U, V> {
@@ -50,15 +48,6 @@ public abstract class BaseServiceImpl<T, U, V, W extends BaseEntity, R extends C
         throw new NoElementFoundException();
     }
 
-    @Override
-    public List<V> findAll() {
-        List<W> all = repository.findAll();
-        List<V> result = new ArrayList<>();
-        for (W w : all) {
-            result.add(mapEntityToFindDTO(w));
-        }
-        return result;
-    }
 
     public abstract W mapSaveDTOToEntity(T t);
 

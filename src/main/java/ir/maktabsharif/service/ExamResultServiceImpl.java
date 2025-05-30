@@ -1,11 +1,12 @@
 package ir.maktabsharif.service;
 
 import ir.maktabsharif.base.service.BaseServiceImpl;
-import ir.maktabsharif.dto.*;
+import ir.maktabsharif.dto.ExamResultFindDTO;
+import ir.maktabsharif.dto.ExamResultSaveDTO;
+import ir.maktabsharif.dto.ExamResultUpdateDTO;
 import ir.maktabsharif.model.Exam;
 import ir.maktabsharif.model.ExamResult;
 import ir.maktabsharif.model.Student;
-import ir.maktabsharif.repository.ExamRepository;
 import ir.maktabsharif.repository.ExamResultRepository;
 
 public class ExamResultServiceImpl extends BaseServiceImpl<ExamResultSaveDTO, ExamResultUpdateDTO, ExamResultFindDTO, ExamResult, ExamResultRepository> implements ExamResultService {

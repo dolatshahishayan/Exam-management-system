@@ -1,8 +1,5 @@
 package ir.maktabsharif.dto;
 
-import ir.maktabsharif.model.Course;
-import ir.maktabsharif.model.Exam;
-import ir.maktabsharif.model.User;
 import ir.maktabsharif.model.enums.QuestionType;
 import lombok.*;
 

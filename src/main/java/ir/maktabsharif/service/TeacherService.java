@@ -7,6 +7,6 @@ import ir.maktabsharif.dto.TeacherUpdateDTO;
 import ir.maktabsharif.model.Teacher;
 
 public interface TeacherService extends BaseService<TeacherSaveDTO, TeacherUpdateDTO, TeacherFindDTO> {
-    TeacherFindDTO register(TeacherSaveDTO teacherSaveDTO);
+    void register(TeacherSaveDTO teacherSaveDTO);
     Teacher mapFindDTOToEntity(TeacherFindDTO teacherFindDTO);
 }

@@ -3,9 +3,10 @@ package ir.maktabsharif.service;
 import ir.maktabsharif.exceptions.NoActiveExamFoundException;
 import ir.maktabsharif.exceptions.NoQuestionFoundException;
 import ir.maktabsharif.exceptions.StudentAlreadyTakenExamException;
-import ir.maktabsharif.model.*;
-import ir.maktabsharif.repository.ExamRepository;
-import ir.maktabsharif.repository.StudentRepository;
+import ir.maktabsharif.model.Exam;
+import ir.maktabsharif.model.ExamResult;
+import ir.maktabsharif.model.Question;
+import ir.maktabsharif.model.Student;
 
 import java.util.*;
 

@@ -5,10 +5,8 @@ import ir.maktabsharif.dto.UserFindDTO;
 import ir.maktabsharif.dto.UserSaveDTO;
 import ir.maktabsharif.dto.UserUpdateDTO;
 import ir.maktabsharif.model.User;
-import ir.maktabsharif.model.enums.Role;
 
 import java.util.List;
-import java.util.Optional;
 
 public interface UserService extends BaseService<UserSaveDTO, UserUpdateDTO, UserFindDTO> {
 

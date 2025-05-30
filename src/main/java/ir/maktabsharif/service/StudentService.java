@@ -9,7 +9,7 @@ import ir.maktabsharif.model.Student;
 import java.util.Map;
 
 public interface StudentService extends BaseService<StudentSaveDTO, StudentUpdateDTO, StudentFindDTO> {
-    StudentFindDTO register(StudentSaveDTO student);
+    void register(StudentSaveDTO student);
     Student mapFindDTOToEntity(StudentFindDTO studentFindDTO);
     StudentUpdateDTO mapEntityToUpdateDTO(Student student);
     void gradeExam(Integer examID, Integer studentId, Map<Integer,Integer> manualScores);
