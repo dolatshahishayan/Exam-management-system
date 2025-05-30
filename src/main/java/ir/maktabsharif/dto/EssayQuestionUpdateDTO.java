@@ -13,7 +13,6 @@ public class EssayQuestionUpdateDTO {
     private Integer id;
     private String text;
     private int defaultScore;
-    @ManyToOne
-    private Exam exam;
+    private ExamDTO exam;
     private int wordLimit;
 }

@@ -14,8 +14,9 @@ public abstract class CrudRepositoryImpl <T extends BaseEntity> implements CrudR
     }
 
     @Override
-    public void save(T t) {
+    public T save(T t) {
         em.persist(t);
+        return t;
     }
 
     @Override

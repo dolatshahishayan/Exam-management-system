@@ -1,10 +1,14 @@
 package ir.maktabsharif.dto;
 
 import ir.maktabsharif.model.Course;
+import ir.maktabsharif.model.Question;
 import jakarta.persistence.ManyToOne;
+import jakarta.persistence.OneToMany;
 import lombok.*;
 
 import java.time.LocalDateTime;
+import java.util.List;
+
 @Getter
 @Setter
 @NoArgsConstructor
@@ -15,7 +19,8 @@ public class ExamFindDTO {
     private String title;
     private String description;
     private LocalDateTime examDate;
-    @ManyToOne
+    private int durationHours;
+    private int durationMinutes;
     private Course course;
-
+    private List<Question> questions;
 }

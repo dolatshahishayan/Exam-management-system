@@ -1,6 +1,7 @@
 package ir.maktabsharif.dto;
 
 import ir.maktabsharif.model.enums.Role;
+import ir.maktabsharif.model.enums.Status;
 import lombok.*;
 
 @Getter
@@ -11,6 +12,8 @@ import lombok.*;
 public class StudentSaveDTO {
     private String firstName;
     private String lastName;
+    private String username;
+    private String password;
     private Role role;
-
+    private Status status;
 }

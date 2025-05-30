@@ -6,7 +6,7 @@ import java.util.List;
 import java.util.Optional;
 
 public interface CrudRepository<T extends BaseEntity> {
-    void save(T t);
+    T save(T t);
     T update(T t);
     void delete(T t);
     Optional<T> findById(Integer id);

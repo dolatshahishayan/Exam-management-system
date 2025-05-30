@@ -16,11 +16,12 @@ public abstract class BaseServiceImpl<T, U, V, W extends BaseEntity, R extends C
     }
 
     @Override
-    public void save(T t) {
+    public V save(T t) {
         repository.beginTransaction();
         W w = mapSaveDTOToEntity(t);
         repository.save(w);
         repository.commitTransaction();
+        return mapEntityToFindDTO(w);
     }
 
     @Override
@@ -66,5 +67,10 @@ public abstract class BaseServiceImpl<T, U, V, W extends BaseEntity, R extends C
     public abstract V mapEntityToFindDTO(W w);
 
     public abstract W mapFindDTOToEntity(V v);
+
+    public abstract T mapEntityToSaveDTO(W w);
+
+    public abstract U mapEntityToUpdateDTO(W w);
+
 
 }

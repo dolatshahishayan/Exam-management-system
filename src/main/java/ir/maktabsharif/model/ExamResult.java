@@ -6,8 +6,8 @@ import jakarta.persistence.ManyToOne;
 import jakarta.persistence.OneToMany;
 import lombok.*;
 
-import java.util.ArrayList;
 import java.util.List;
+
 @Entity
 @Getter
 @Setter
@@ -15,23 +15,39 @@ import java.util.List;
 @AllArgsConstructor
 @ToString
 public class ExamResult extends BaseEntity {
+
     @ManyToOne
     private Student student;
+
     @ManyToOne
     private Exam exam;
-    @OneToMany(mappedBy = "examResult")
-    private List<Answer> answers = new ArrayList<>();
+
     private double score;
-    private boolean completed;
 
-    public void saveAnswer(Integer questionId, String answerText) {
-        Answer answer = new Answer(this, questionId, answerText);
-        answers.add(answer);
-    }
-
-    public void setScore(double score) {
+    private boolean isFinalized;
+    @OneToMany
+    private List<StudentAnswer> studentAnswers;
+    public ExamResult(Integer id,Student student, Exam exam, double score,boolean isFinalized) {
+        super(id);
+        this.student = student;
+        this.exam = exam;
         this.score = score;
-        this.completed = true;
+        this.isFinalized = isFinalized;
     }
 
+    public void finalizeResult() {
+        this.isFinalized = true;
+    }
+
+    public boolean isFinalized() {
+        return isFinalized;
+    }
+    public void saveAnswer(Student student,Exam exam,Question question, String answer) {
+        if (this.isFinalized) {
+            throw new IllegalStateException("Cannot save answer. Exam is already finalized.");
+        }
+
+        StudentAnswer studentAnswer = new StudentAnswer(student,exam, question, answer);
+        studentAnswers.add(studentAnswer);
+    }
 }

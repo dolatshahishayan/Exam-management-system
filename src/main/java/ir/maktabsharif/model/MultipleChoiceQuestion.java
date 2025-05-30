@@ -15,10 +15,11 @@ import java.util.List;
 @AllArgsConstructor
 @ToString
 public class MultipleChoiceQuestion extends Question{
-    private String option1;
-    private String option2;
-    private String option3;
-    private String option4;
-    private String correctOption;
-
+    private List<String> options;
+    private int correctOptionIndex;
+public MultipleChoiceQuestion(String description,User teacher,List<String> options,int correctOptionIndex) {
+    super(description,teacher);
+    this.options = options;
+    this.correctOptionIndex = correctOptionIndex;
+}
 }

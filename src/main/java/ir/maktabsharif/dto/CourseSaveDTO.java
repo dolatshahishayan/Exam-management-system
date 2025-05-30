@@ -1,10 +1,16 @@
 package ir.maktabsharif.dto;
 
+import ir.maktabsharif.model.Question;
+import ir.maktabsharif.model.Student;
+import ir.maktabsharif.model.StudentCourseEnrollment;
 import ir.maktabsharif.model.Teacher;
 import jakarta.persistence.ManyToOne;
+import jakarta.persistence.OneToMany;
 import lombok.*;
 
 import java.time.LocalDateTime;
+import java.util.List;
+
 @Getter
 @Setter
 @NoArgsConstructor
@@ -15,6 +21,4 @@ public class CourseSaveDTO {
     private String description;
     private LocalDateTime startDate;
     private LocalDateTime endDate;
-    @ManyToOne
-    private Teacher teacher;
 }

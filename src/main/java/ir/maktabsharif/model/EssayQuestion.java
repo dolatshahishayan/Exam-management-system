@@ -12,5 +12,7 @@ import lombok.*;
 @ToString
 public class EssayQuestion extends Question{
     private int wordLimit;
-
+    public EssayQuestion(String text, User creator) {
+        super(text, creator);
+    }
 }

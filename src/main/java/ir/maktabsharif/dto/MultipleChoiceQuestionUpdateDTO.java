@@ -4,6 +4,8 @@ import ir.maktabsharif.model.Exam;
 import jakarta.persistence.ManyToOne;
 import lombok.*;
 
+import java.util.List;
+
 @Getter
 @Setter
 @NoArgsConstructor
@@ -13,11 +15,7 @@ public class MultipleChoiceQuestionUpdateDTO {
     private Integer id;
     private String text;
     private int defaultScore;
-    @ManyToOne
-    private Exam exam;
-    private String option1;
-    private String option2;
-    private String option3;
-    private String option4;
-    private String correctOption;
+    private ExamDTO exam;
+    private List<String> options;
+    private int correctOptionIndex;
 }

@@ -6,7 +6,7 @@ import java.util.List;
 import java.util.Optional;
 
 public interface BaseService<T,U,V> {
-    void save(T t);
+    V save(T t);
     V update(U t);
     void delete(Integer id);
     V findById(Integer id);
